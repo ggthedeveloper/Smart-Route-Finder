@@ -129,20 +129,6 @@ Flask (app.py)
 
 ---
 
-## 🔧 Configuration
-
-Edit `utils/helpers.py` to change fare parameters:
-
-```python
-BASE_FARE       = 2.50   # USD flat pickup charge
-RATE_PER_KM     = 1.20   # USD per kilometre
-RATE_PER_MIN    = 0.25   # USD per minute
-SURGE_THRESHOLD = 15     # km above which surge kicks in
-SURGE_MULTIPLIER = 1.3   # 30% surge factor
-```
-
----
-
 ## 🗺 Offline / Demo Mode
 
 When the OSM Overpass API is unreachable (firewall, air-gapped systems), the system automatically switches to a **synthetic 12×12 city grid** with:
